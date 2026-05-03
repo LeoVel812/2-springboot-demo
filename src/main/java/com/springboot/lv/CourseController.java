@@ -13,7 +13,8 @@ public class CourseController {
         return List.of(
                 new Course(1, "Learn AWS", "AWS author"),
                 new Course(2, "Learn DevOps", "DevOps author"),
-                new Course(3, "Learn Azure", "Azure author")
+                new Course(3, "Learn Azure", "Azure author"),
+                new Course(4, "Learn GCP", "gcp author")
         );
     }
 
